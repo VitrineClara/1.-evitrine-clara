@@ -27,7 +27,6 @@
   --shadow-md: 0 12px 32px rgba(16, 47, 54, 0.09);
   --radius: 16px;
 }
-
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
@@ -38,571 +37,101 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
 }
-
-h1, h2, h3, .brand, .art-title {
-  font-family: 'Manrope', system-ui, sans-serif;
-  color: var(--petrol-dark);
-}
-
+h1, h2, h3, .brand, .art-title { font-family: 'Manrope', system-ui, sans-serif; color: var(--petrol-dark); }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; }
 .wrap { width: min(1160px, calc(100% - 36px)); margin: auto; }
-
-header {
-  background: rgba(247, 247, 242, 0.92);
-  border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  backdrop-filter: blur(12px);
-}
-.top {
-  height: 74px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  font-weight: 800;
-  letter-spacing: -0.5px;
-  font-size: 21px;
-}
-.mark {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: var(--petrol-dark);
-  color: var(--ivory);
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  border-bottom: 3px solid var(--amber);
-}
-nav {
-  display: flex;
-  gap: 26px;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
-}
+header { background: rgba(247, 247, 242, 0.92); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; backdrop-filter: blur(12px); }
+.top { height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: -0.5px; font-size: 21px; }
+.mark { width: 36px; height: 36px; border-radius: 10px; background: var(--petrol-dark); color: var(--ivory); display: grid; place-items: center; font-weight: 800; border-bottom: 3px solid var(--amber); }
+nav { display: flex; gap: 26px; color: var(--muted); font-size: 14px; font-weight: 600; }
 nav a:hover { color: var(--emerald); }
 .top-actions { display: flex; align-items: center; gap: 10px; }
-.status-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: var(--emerald-soft);
-  color: var(--emerald);
-  border: 1px solid #C6E2D7;
-  border-radius: 999px;
-  padding: 6px 12px;
-  font-size: 12px;
-  font-weight: 700;
-}
-.status-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--emerald);
-}
-.btn-admin {
-  border: 1px solid var(--line);
-  background: var(--ivory-card);
-  color: var(--petrol-dark);
-  border-radius: 999px;
-  padding: 7px 14px;
-  font-size: 12px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.2s;
-}
-.btn-admin:hover {
-  border-color: var(--petrol-dark);
-  background: var(--petrol-dark);
-  color: white;
-}
+.status-badge { display: inline-flex; align-items: center; gap: 6px; background: var(--emerald-soft); color: var(--emerald); border: 1px solid #C6E2D7; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 700; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); }
+.btn-admin { border: 1px solid var(--line); background: var(--ivory-card); color: var(--petrol-dark); border-radius: 999px; padding: 7px 14px; font-size: 12px; font-weight: 700; cursor: pointer; transition: 0.2s; }
+.btn-admin:hover { border-color: var(--petrol-dark); background: var(--petrol-dark); color: white; }
 
-.hero {
-  padding: 52px 0 36px;
-  background: radial-gradient(ellipse at 85% 10%, #E3EFE9 0%, transparent 48%), linear-gradient(180deg, #F7F7F2 0%, #EFF4F0 100%);
-  border-bottom: 1px solid var(--line);
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  align-items: center;
-  gap: 36px;
-}
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--emerald);
-  font-size: 12px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 1.2px;
-}
+
+  .hero { padding: 52px 0 36px; background: radial-gradient(ellipse at 85% 10%, #E3EFE9 0%, transparent 48%), linear-gradient(180deg, #F7F7F2 0%, #EFF4F0 100%); border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; align-items: center; gap: 36px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--emerald); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.2px; }
 .eyebrow span { color: var(--amber); }
-h1 {
-  font-size: clamp(34px, 4.6vw, 54px);
-  line-height: 1.06;
-  letter-spacing: -1.8px;
-  margin: 12px 0 16px;
-  max-width: 680px;
-}
-.hero p {
-  font-size: 17px;
-  color: var(--muted);
-  max-width: 580px;
-  margin: 0 0 24px;
-}
-.searchbox {
-  display: flex;
-  background: var(--ivory-card);
-  border: 1.5px solid #D5E0D9;
-  border-radius: 14px;
-  padding: 6px;
-  box-shadow: var(--shadow-md);
-  max-width: 600px;
-  transition: border-color 0.2s;
-}
+h1 { font-size: clamp(34px, 4.6vw, 54px); line-height: 1.06; letter-spacing: -1.8px; margin: 12px 0 16px; max-width: 680px; }
+.hero p { font-size: 17px; color: var(--muted); max-width: 580px; margin: 0 0 24px; }
+.searchbox { display: flex; background: var(--ivory-card); border: 1.5px solid #D5E0D9; border-radius: 14px; padding: 6px; box-shadow: var(--shadow-md); max-width: 600px; }
 .searchbox:focus-within { border-color: var(--emerald); }
-.searchbox input {
-  border: 0;
-  outline: 0;
-  flex: 1;
-  min-width: 0;
-  padding: 11px 14px;
-  color: var(--ink);
-  background: transparent;
-}
-.primary {
-  border: 0;
-  background: var(--emerald);
-  color: white;
-  padding: 12px 22px;
-  border-radius: 10px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: 0.2s;
-}
+.searchbox input { border: 0; outline: 0; flex: 1; min-width: 0; padding: 11px 14px; color: var(--ink); background: transparent; }
+.primary { border: 0; background: var(--emerald); color: white; padding: 12px 22px; border-radius: 10px; font-weight: 700; cursor: pointer; transition: 0.2s; }
 .primary:hover { background: var(--emerald-hover); }
-.hero-note {
-  font-size: 12px !important;
-  margin-top: 12px !important;
-  color: var(--muted);
-}
-
-.hero-art {
-  background: var(--petrol-dark);
-  color: var(--ivory);
-  border-radius: 22px;
-  padding: 28px;
-  position: relative;
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  border-top: 4px solid var(--amber);
-}
-.hero-art:after {
-  content: "";
-  position: absolute;
-  width: 210px;
-  height: 210px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 50%;
-  right: -50px;
-  top: -50px;
-  box-shadow: 0 0 0 24px rgba(255, 255, 255, 0.03);
-}
-.art-kicker {
-  color: var(--amber);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
-.art-title {
-  color: #FFFFFF;
-  font-size: 25px;
-  line-height: 1.18;
-  font-weight: 800;
-  margin: 12px 0;
-}
-.art-copy {
-  color: #C8D8D4;
-  font-size: 14px;
-  line-height: 1.5;
-}
-.art-chip {
-  display: inline-block;
-  margin-top: 20px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 99px;
-  padding: 7px 13px;
-  font-size: 12px;
-  color: #E6F3EE;
-}
-
+.hero-note { font-size: 12px !important; margin-top: 12px !important; color: var(--muted); }
+.hero-art { background: var(--petrol-dark); color: var(--ivory); border-radius: 22px; padding: 28px; position: relative; overflow: hidden; box-shadow: var(--shadow-md); border-top: 4px solid var(--amber); }
+.art-kicker { color: var(--amber); font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+.art-title { color: #FFFFFF; font-size: 25px; line-height: 1.18; font-weight: 800; margin: 12px 0; }
+.art-copy { color: #C8D8D4; font-size: 14px; line-height: 1.5; }
+.art-chip { display: inline-block; margin-top: 20px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 99px; padding: 7px 13px; font-size: 12px; color: #E6F3EE; }
 section { padding: 42px 0; }
-.section-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 18px;
-  margin-bottom: 22px;
-}
-h2 {
-  font-size: 26px;
-  letter-spacing: -0.7px;
-  margin: 4px 0;
-}
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 18px; margin-bottom: 22px; }
+h2 { font-size: 26px; letter-spacing: -0.7px; margin: 4px 0; }
 .sub { color: var(--muted); margin: 0; font-size: 14px; }
-
-.categories {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-}
-.cat {
-  border: 1px solid var(--line);
-  background: var(--ivory-card);
-  border-radius: 14px;
-  padding: 16px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-weight: 700;
-  color: var(--petrol-dark);
-  cursor: pointer;
-  transition: 0.2s;
-  box-shadow: var(--shadow-sm);
-}
-.cat:hover, .cat.active {
-  border-color: var(--emerald);
-  background: var(--emerald-soft);
-  transform: translateY(-2px);
-}
-.cat-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  background: var(--ivory);
-  display: grid;
-  place-items: center;
-  font-size: 20px;
-}
-
-.toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  margin: 20px 0;
-  flex-wrap: wrap;
-}
+.categories { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cat { border: 1px solid var(--line); background: var(--ivory-card); border-radius: 14px; padding: 16px; display: flex; align-items: center; gap: 12px; font-weight: 700; color: var(--petrol-dark); cursor: pointer; transition: 0.2s; box-shadow: var(--shadow-sm); }
+.cat:hover, .cat.active { border-color: var(--emerald); background: var(--emerald-soft); transform: translateY(-2px); }
+.cat-icon { width: 40px; height: 40px; border-radius: 11px; background: var(--ivory); display: grid; place-items: center; font-size: 20px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 20px 0; flex-wrap: wrap; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; }
-.filter {
-  border: 1px solid var(--line);
-  background: var(--ivory-card);
-  color: var(--muted);
-  border-radius: 99px;
-  padding: 8px 15px;
-  font-size: 13px;
-  cursor: pointer;
-  font-weight: 700;
-  transition: 0.2s;
-}
-.filter:hover { border-color: var(--petrol-dark); color: var(--petrol-dark); }
-.filter.active {
-  background: var(--petrol-dark);
-  border-color: var(--petrol-dark);
-  color: white;
-}
-select {
-  border: 1px solid var(--line);
-  background: var(--ivory-card);
-  border-radius: 10px;
-  padding: 9px 13px;
-  color: var(--ink);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-.card {
-  background: var(--ivory-card);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: 0.25s;
-  box-shadow: var(--shadow-sm);
-}
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-md);
-  border-color: #C5D6CC;
-}
-.product-visual {
-  height: 185px;
-  background: linear-gradient(135deg, #EFF4F0, #E3ECE6);
-  display: grid;
-  place-items: center;
-  position: relative;
-  overflow: hidden;
-}
-.product-visual img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.product-visual .emoji {
-  font-size: 62px;
-  filter: drop-shadow(0 8px 10px rgba(16, 47, 54, 0.12));
-}
-.badge-tag {
-  position: absolute;
-  left: 12px;
-  top: 12px;
-  background: rgba(255, 255, 255, 0.95);
-  border: 1px solid var(--line);
-  border-radius: 99px;
-  padding: 4px 10px;
-  font-size: 10px;
-  font-weight: 800;
-  color: var(--petrol-dark);
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-}
-.badge-tag.verified {
-  background: var(--amber-soft);
-  border-color: #EAD3A8;
-  color: #8A611C;
-}
-.card-body {
-  padding: 18px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-.category {
-  font-size: 11px;
-  color: var(--emerald);
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-}
-.card h3 {
-  font-size: 17px;
-  line-height: 1.32;
-  margin: 6px 0 8px;
-}
-.desc {
-  font-size: 13.5px;
-  color: var(--muted);
-  margin: 0 0 16px;
-  flex: 1;
-}
-.price-row {
-  margin-bottom: 14px;
-  padding-top: 10px;
-  border-top: 1px dashed var(--line);
-}
-.price-val {
-  font-family: 'Manrope', sans-serif;
-  font-size: 19px;
-  font-weight: 800;
-  color: var(--petrol-dark);
-}
-.price-date {
-  display: block;
-  font-size: 11px;
-  color: var(--muted);
-}
-.card-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-.store {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--muted);
-}
-.btn-offer {
-  border: 0;
-  background: var(--emerald);
-  color: white;
-  border-radius: 10px;
-  padding: 9px 14px;
-  font-weight: 700;
-  font-size: 12.5px;
-  cursor: pointer;
-  transition: 0.2s;
-  text-align: center;
-}
+.filter { border: 1px solid var(--line); background: var(--ivory-card); color: var(--muted); border-radius: 99px; padding: 8px 15px; font-size: 13px; cursor: pointer; font-weight: 700; }
+.filter.active { background: var(--petrol-dark); border-color: var(--petrol-dark); color: white; }
+select { border: 1px solid var(--line); background: var(--ivory-card); border-radius: 10px; padding: 9px 13px; color: var(--ink); font-size: 13px; font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { background: var(--ivory-card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: 0.25s; box-shadow: var(--shadow-sm); }
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: #C5D6CC; }
+.product-visual { height: 185px; background: linear-gradient(135deg, #EFF4F0, #E3ECE6); display: grid; place-items: center; position: relative; overflow: hidden; }
+.product-visual img { width: 100%; height: 100%; object-fit: cover; }
+.product-visual .emoji { font-size: 62px; }
+.badge-tag { position: absolute; left: 12px; top: 12px; background: rgba(255, 255, 255, 0.95); border: 1px solid var(--line); border-radius: 99px; padding: 4px 10px; font-size: 10px; font-weight: 800; color: var(--petrol-dark); text-transform: uppercase; }
+.badge-tag.verified { background: var(--amber-soft); border-color: #EAD3A8; color: #8A611C; }
+.card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+.category { font-size: 11px; color: var(--emerald); font-weight: 800; text-transform: uppercase; }
+.card h3 { font-size: 17px; line-height: 1.32; margin: 6px 0 8px; }
+.desc { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; flex: 1; }
+.price-row { margin-bottom: 14px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.price-val { font-family: 'Manrope', sans-serif; font-size: 19px; font-weight: 800; color: var(--petrol-dark); }
+.price-date { display: block; font-size: 11px; color: var(--muted); }
+.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.store { font-size: 12px; font-weight: 600; color: var(--muted); }
+.btn-offer { border: 0; background: var(--emerald); color: white; border-radius: 10px; padding: 9px 14px; font-weight: 700; font-size: 12.5px; cursor: pointer; text-align: center; }
 .btn-offer:hover { background: var(--emerald-hover); }
 
-.editorial {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-}
-.editorial-card {
-  background: var(--emerald-soft);
-  border: 1px solid #CDE3D9;
-  border-radius: 18px;
-  padding: 26px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.editorial-card.dark {
-  background: var(--petrol-dark);
-  border-color: var(--petrol-dark);
-  color: var(--ivory);
-}
-.editorial-card p {
-  max-width: 440px;
-  opacity: 0.85;
-  margin: 10px 0 0;
-  font-size: 14px;
-}
-.editorial-card h3 {
-  font-size: 21px;
-  margin: 8px 0 0;
-  line-height: 1.22;
-}
-.editorial-card.dark h3 { color: #FFFFFF; }
-.tag {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: var(--emerald);
-}
-.dark .tag { color: var(--amber); }
 
-.notice {
-  background: var(--ivory-card);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--amber);
-  border-radius: 14px;
-  padding: 20px 22px;
-  display: flex;
-  gap: 15px;
-  align-items: flex-start;
-  color: var(--muted);
-  font-size: 13.5px;
-  box-shadow: var(--shadow-sm);
-}
+  .editorial { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.editorial-card { background: var(--emerald-soft); border: 1px solid #CDE3D9; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; }
+.editorial-card.dark { background: var(--petrol-dark); border-color: var(--petrol-dark); color: var(--ivory); }
+.editorial-card p { max-width: 440px; opacity: 0.85; margin: 10px 0 0; font-size: 14px; }
+.editorial-card h3 { font-size: 21px; margin: 8px 0 0; line-height: 1.22; }
+.editorial-card.dark h3 { color: #FFFFFF; }
+.tag { font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--emerald); }
+.dark .tag { color: var(--amber); }
+.notice { background: var(--ivory-card); border: 1px solid var(--line); border-left: 4px solid var(--amber); border-radius: 14px; padding: 20px 22px; display: flex; gap: 15px; align-items: flex-start; color: var(--muted); font-size: 13.5px; box-shadow: var(--shadow-sm); }
 .notice strong { color: var(--petrol-dark); }
 .notice-icon { font-size: 22px; }
-
-footer {
-  background: var(--petrol-dark);
-  color: #C8D8D4;
-  padding: 38px 0;
-  margin-top: 30px;
-}
-.footgrid {
-  display: flex;
-  justify-content: space-between;
-  gap: 25px;
-  flex-wrap: wrap;
-}
-.footbrand {
-  font-family: 'Manrope', sans-serif;
-  font-weight: 800;
-  font-size: 20px;
-  color: white;
-}
-.footcopy {
-  font-size: 12.5px;
-  color: #9FB5B0;
-  max-width: 480px;
-  margin-top: 8px;
-}
-.footlinks {
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-  font-size: 13px;
-  align-items: center;
-}
+footer { background: var(--petrol-dark); color: #C8D8D4; padding: 38px 0; margin-top: 30px; }
+.footgrid { display: flex; justify-content: space-between; gap: 25px; flex-wrap: wrap; }
+.footbrand { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; color: white; }
+.footcopy { font-size: 12.5px; color: #9FB5B0; max-width: 480px; margin-top: 8px; }
+.footlinks { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; align-items: center; }
 .footlinks a:hover { color: var(--amber); }
-
-.empty {
-  padding: 40px;
-  text-align: center;
-  color: var(--muted);
-  grid-column: 1 / -1;
-  background: var(--ivory-card);
-  border: 1.5px dashed #CBD7CF;
-  border-radius: 16px;
-}
-
-dialog {
-  border: 0;
-  border-radius: 18px;
-  padding: 0;
-  max-width: 500px;
-  width: calc(100% - 28px);
-  box-shadow: 0 24px 60px rgba(16, 47, 54, 0.25);
-  background: var(--ivory-card);
-}
+.empty { padding: 40px; text-align: center; color: var(--muted); grid-column: 1 / -1; background: var(--ivory-card); border: 1.5px dashed #CBD7CF; border-radius: 16px; }
+dialog { border: 0; border-radius: 18px; padding: 0; max-width: 500px; width: calc(100% - 28px); box-shadow: 0 24px 60px rgba(16, 47, 54, 0.25); background: var(--ivory-card); }
 dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px); }
 .modal { padding: 26px; }
-.modal-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 16px;
-}
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
 .modal h3 { margin: 0; font-size: 20px; }
-.close {
-  border: 0;
-  background: var(--ivory);
-  color: var(--petrol-dark);
-  border-radius: 8px;
-  padding: 6px 11px;
-  font-weight: 700;
-  cursor: pointer;
-}
+.close { border: 0; background: var(--ivory); color: var(--petrol-dark); border-radius: 8px; padding: 6px 11px; font-weight: 700; cursor: pointer; }
 .form-group { margin-bottom: 13px; }
-.form-group label {
-  display: block;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--petrol-dark);
-  margin-bottom: 5px;
-}
-.form-group input, .form-group select, .form-group textarea {
-  width: 100%;
-  border: 1px solid #CBD6CF;
-  border-radius: 10px;
-  padding: 10px 12px;
-  font-size: 14px;
-  background: var(--ivory);
-}
-.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-  outline: none;
-  border-color: var(--emerald);
-  background: #FFF;
-}
-
+.form-group label { display: block; font-size: 12.5px; font-weight: 700; color: var(--petrol-dark); margin-bottom: 5px; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; border: 1px solid #CBD6CF; border-radius: 10px; padding: 10px 12px; font-size: 14px; background: var(--ivory); }
 @media (max-width: 840px) {
   nav { display: none; }
   .hero-grid { grid-template-columns: 1fr; }
@@ -622,7 +151,6 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
 }
 </style>
 </head>
-
 <body>
 
 <header>
@@ -644,7 +172,8 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
   </div>
 </header>
 
-<main>
+
+  <main>
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
@@ -676,22 +205,10 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
         <p class="sub">Selecione uma categoria para filtrar a vitrine.</p>
       </div>
       <div class="categories">
-        <div class="cat" onclick="selecionarCategoria('Ferramentas', this)">
-          <span class="cat-icon">🛠️</span>
-          <span>Ferramentas</span>
-        </div>
-        <div class="cat" onclick="selecionarCategoria('Tecnologia', this)">
-          <span class="cat-icon">🎧</span>
-          <span>Tecnologia</span>
-        </div>
-        <div class="cat" onclick="selecionarCategoria('Casa', this)">
-          <span class="cat-icon">🏡</span>
-          <span>Casa &amp; Organização</span>
-        </div>
-        <div class="cat" onclick="selecionarCategoria('Utilidades', this)">
-          <span class="cat-icon">✨</span>
-          <span>Utilidades</span>
-        </div>
+        <div class="cat" onclick="selecionarCategoria('Ferramentas', this)"><span class="cat-icon">🛠️</span><span>Ferramentas</span></div>
+        <div class="cat" onclick="selecionarCategoria('Tecnologia', this)"><span class="cat-icon">🎧</span><span>Tecnologia</span></div>
+        <div class="cat" onclick="selecionarCategoria('Casa', this)"><span class="cat-icon">🏡</span><span>Casa &amp; Organização</span></div>
+        <div class="cat" onclick="selecionarCategoria('Utilidades', this)"><span class="cat-icon">✨</span><span>Utilidades</span></div>
       </div>
     </div>
   </section>
@@ -705,9 +222,8 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
         </div>
         <p class="sub" id="vitrineSub">Produtos selecionados com identificação da loja parceira.</p>
       </div>
-
       <div class="toolbar">
-        <div class="filters" id="filterPills">
+        <div class="filters">
           <button class="filter active" onclick="selecionarCategoria('Todos', this)">Todos</button>
           <button class="filter" onclick="selecionarCategoria('Ferramentas', this)">Ferramentas</button>
           <button class="filter" onclick="selecionarCategoria('Tecnologia', this)">Tecnologia</button>
@@ -719,14 +235,14 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
           <option value="az">Nome: A–Z</option>
         </select>
       </div>
-
       <div class="grid" id="productGrid">
         <div class="empty">Carregando produtos da vitrine...</div>
       </div>
     </div>
   </section>
 
-  <section id="guias">
+
+      <section id="guias">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -739,14 +255,14 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
           <div>
             <span class="tag">Critério Técnico</span>
             <h3>O que observar antes de escolher uma ferramenta?</h3>
-            <p>Potência real, tipo de uso (doméstico ou profissional), ergonomia, assistência técnica e disponibilidade de peças de reposição: pontos que evitam gastos desnecessários.</p>
+            <p>Potência real, tipo de uso, ergonomia e assistência técnica: pontos que evitam gastos desnecessários.</p>
           </div>
         </article>
         <article class="editorial-card dark">
           <div>
             <span class="tag">Compromisso Editorial</span>
             <h3>Não escolhemos apenas pelo menor preço.</h3>
-            <p>Avaliamos especificações, reputação do vendedor e adequação ao uso — sem inventar avaliações falsas ou criar contagem regressiva enganosa.</p>
+            <p>Avaliamos especificações, reputação do vendedor e adequação ao uso — sem pressa artificial.</p>
           </div>
         </article>
       </div>
@@ -759,7 +275,7 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
         <span class="notice-icon">ⓘ</span>
         <div>
           <strong>Transparência faz parte da Vitrine Clara.</strong><br>
-          Alguns links publicados nesta plataforma são links de afiliado. Isso significa que podemos receber uma comissão caso você realize uma compra através deles, <strong>sem nenhum custo adicional para você</strong>. A venda, o pagamento, a entrega e a garantia são de total responsabilidade da loja parceira indicada.
+          Alguns links são de afiliado e podemos receber comissão sem custo adicional para você. A venda e a entrega são feitas pela loja parceira.
         </div>
       </div>
     </div>
@@ -770,7 +286,7 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
   <div class="wrap footgrid">
     <div>
       <div class="footbrand">Vitrine Clara</div>
-      <p class="footcopy">Plataforma independente de descoberta, curadoria e recomendação de produtos, construída com foco em clareza e boas decisões de compra.</p>
+      <p class="footcopy">Plataforma independente de descoberta, curadoria e recomendação de produtos.</p>
     </div>
     <div class="footlinks">
       <a href="#descobrir">Catálogo</a>
@@ -788,91 +304,31 @@ dialog::backdrop { background: rgba(16, 47, 54, 0.72); backdrop-filter: blur(4px
       <button class="close" onclick="fecharAdmin()">✕</button>
     </div>
     <form id="productForm" onsubmit="salvarProduto(event)">
-      <div class="form-group">
-        <label>Nome do Produto *</label>
-        <input type="text" id="prodNome" required placeholder="Ex: Furadeira de Impacto Bosch GSB 550 RE">
-      </div>
-      <div class="form-group">
-        <label>Categoria *</label>
-        <select id="prodCategoria" required>
-          <option value="Ferramentas">Ferramentas</option>
-          <option value="Tecnologia">Tecnologia</option>
-          <option value="Casa">Casa</option>
-          <option value="Utilidades">Utilidades</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Descrição Curta e Critério de Escolha *</label>
-        <textarea id="prodDesc" rows="3" required placeholder="Explique para quem serve e o diferencial técnico deste modelo..."></textarea>
-      </div>
-      <div class="form-group">
-        <label>Loja Parceira *</label>
-        <input type="text" id="prodLoja" required placeholder="Ex: Mercado Livre, Amazon, Shopee">
-      </div>
-      <div class="form-group">
-        <label>Preço Observado (Opcional)</label>
-        <input type="text" id="prodPreco" placeholder="Ex: R$ 289,90">
-      </div>
-      <div class="form-group">
-        <label>Link de Afiliado Oficial *</label>
-        <input type="url" id="prodLink" required placeholder="https://...">
-      </div>
-      <div class="form-group">
-        <label>URL da Imagem Autorizada (Opcional)</label>
-        <input type="url" id="prodImagem" placeholder="https://... (deixe vazio para usar ícone da categoria)">
-      </div>
+      <div class="form-group"><label>Nome do Produto *</label><input type="text" id="prodNome" required></div>
+      <div class="form-group"><label>Categoria *</label><select id="prodCategoria" required><option value="Ferramentas">Ferramentas</option><option value="Tecnologia">Tecnologia</option><option value="Casa">Casa</option><option value="Utilidades">Utilidades</option></select></div>
+      <div class="form-group"><label>Descrição Curta *</label><textarea id="prodDesc" rows="3" required></textarea></div>
+      <div class="form-group"><label>Loja Parceira *</label><input type="text" id="prodLoja" required placeholder="Ex: Mercado Livre, Amazon"></div>
+      <div class="form-group"><label>Preço Observado</label><input type="text" id="prodPreco" placeholder="Ex: R$ 289,90"></div>
+      <div class="form-group"><label>Link de Afiliado *</label><input type="url" id="prodLink" required placeholder="https://..."></div>
+      <div class="form-group"><label>URL da Imagem (Opcional)</label><input type="url" id="prodImagem" placeholder="https://..."></div>
       <button type="submit" class="primary" style="width:100%" id="btnSalvar">Publicar na Vitrine</button>
     </form>
   </div>
 </dialog>
 
-<script>
+
+  <script>
 const SENHA_ADMIN = "vitrine2026";
 let categoriaAtual = "Todos";
 let todosProdutos = [];
 
 const exemplosIniciais = [
-  {
-    id: "demo-1",
-    nome: "Furadeira de Impacto 650W com Mandril 1/2\"",
-    categoria: "Ferramentas",
-    descricao: "Modelo versátil para alvenaria, madeira e metal em uso doméstico e manutenção. Boa relação entre peso e torque.",
-    loja: "Mercado Livre",
-    preco: "Consulte na loja",
-    link: "#transparencia",
-    imagem: "",
-    demo: true
-  },
-  {
-    id: "demo-2",
-    nome: "Suporte Articulado de Mesa para Monitor",
-    categoria: "Tecnologia",
-    descricao: "Libera espaço na bancada e permite ajuste ergonômico de altura e inclinação para telas de 17 a 32 polegadas.",
-    loja: "Amazon",
-    preco: "Consulte na loja",
-    link: "#transparencia",
-    imagem: "",
-    demo: true
-  },
-  {
-    id: "demo-3",
-    nome: "Kit Organizador Modular Empilhável",
-    categoria: "Casa",
-    descricao: "Ideal para organizar parafusos, peças pequenas ou itens de escritório com visualização rápida do conteúdo.",
-    loja: "Shopee",
-    preco: "Consulte na loja",
-    link: "#transparencia",
-    imagem: "",
-    demo: true
-  }
+  { id: "demo-1", nome: "Furadeira de Impacto 650W com Mandril 1/2\"", categoria: "Ferramentas", descricao: "Modelo versátil para alvenaria, madeira e metal em uso doméstico e manutenção.", loja: "Mercado Livre", preco: "Consulte na loja", link: "#transparencia", imagem: "", demo: true },
+  { id: "demo-2", nome: "Suporte Articulado de Mesa para Monitor", categoria: "Tecnologia", descricao: "Libera espaço na bancada e permite ajuste ergonômico de altura e inclinação.", loja: "Amazon", preco: "Consulte na loja", link: "#transparencia", imagem: "", demo: true },
+  { id: "demo-3", nome: "Kit Organizador Modular Empilhável", categoria: "Casa", descricao: "Ideal para organizar parafusos, peças pequenas ou itens de escritório.", loja: "Shopee", preco: "Consulte na loja", link: "#transparencia", imagem: "", demo: true }
 ];
 
-const iconesCategoria = {
-  "Ferramentas": "🛠️",
-  "Tecnologia": "🎧",
-  "Casa": "🏡",
-  "Utilidades": "✨"
-};
+const iconesCategoria = { "Ferramentas": "🛠️", "Tecnologia": "🎧", "Casa": "🏡", "Utilidades": "✨" };
 
 async function carregarProdutos() {
   const statusEl = document.getElementById("dbStatus");
@@ -880,7 +336,117 @@ async function carregarProdutos() {
     const res = await fetch("/api/produtos");
     if (!res.ok) throw new Error("API indisponível");
     const dados = await res.json();
-    
     if (Array.isArray(dados) && dados.length > 0) {
+      todosProdutos = dados;
+      statusEl.innerHTML = '<span class="status-dot"></span> Vitrine Ativa';
+      document.getElementById("vitrineTag").textContent = "Curadoria Verificada";
+    } else {
+      todosProdutos = exemplosIniciais;
+      statusEl.innerHTML = '<span class="status-dot"></span> Banco Conectado (Modo Demo)';
+      document.getElementById("vitrineTag").textContent = "Vitrine Demonstrativa";
+    }
+  } catch (err) {
+    todosProdutos = exemplosIniciais;
+    statusEl.innerHTML = '<span class="status-dot" style="background:#C8963E"></span> Modo Demonstração';
+  }
+  filtrarProdutos();
+}
 
-  
+function selecionarCategoria(cat, el) {
+  categoriaAtual = cat;
+  document.querySelectorAll(".filter, .cat").forEach(btn => btn.classList.remove("active"));
+  if (el) el.classList.add("active");
+  filtrarProdutos();
+}
+
+function filtrarProdutos() {
+  const termo = document.getElementById("searchInput").value.toLowerCase().trim();
+  const ordem = document.getElementById("sortSelect").value;
+  const grid = document.getElementById("productGrid");
+
+  let filtrados = todosProdutos.filter(p => {
+    const bateCat = categoriaAtual === "Todos" || (p.categoria && p.categoria.toLowerCase() === categoriaAtual.toLowerCase());
+    const bateBusca = !termo || (p.nome && p.nome.toLowerCase().includes(termo)) || (p.descricao && p.descricao.toLowerCase().includes(termo));
+    return bateCat && bateBusca;
+  });
+
+  if (ordem === "az") filtrados.sort((a, b) => (a.nome || "").localeCompare(b.nome || ""));
+
+  if (filtrados.length === 0) {
+    grid.innerHTML = '<div class="empty">Nenhum produto encontrado para essa busca ou categoria.</div>';
+    return;
+  }
+
+  grid.innerHTML = filtrados.map(p => {
+    const icone = iconesCategoria[p.categoria] || "📦";
+    const visualHtml = p.imagem ? `<img src="${p.imagem}" alt="${p.nome}" loading="lazy">` : `<span class="emoji">${icone}</span>`;
+    const seloHtml = p.demo ? `<span class="badge-tag">Exemplo</span>` : `<span class="badge-tag verified">✓ Verificado</span>`;
+    const textoBotao = p.demo ? "Ver exemplo" : `Ver na ${p.loja || "loja"} ↗`;
+    const targetAttr = p.demo ? "" : `target="_blank" rel="sponsored nofollow noopener"`;
+
+    return `<article class="card">
+      <div class="product-visual">${seloHtml}${visualHtml}</div>
+      <div class="card-body">
+        <span class="category">${p.categoria || "Geral"}</span>
+        <h3>${p.nome}</h3>
+        <p class="desc">${p.descricao || ""}</p>
+        <div class="price-row">
+          <span class="price-val">${p.preco || "Consultar oferta"}</span>
+          <span class="price-date">Sujeito a alteração na loja parceira</span>
+        </div>
+        <div class="card-foot">
+          <span class="store">Loja: <strong>${p.loja || "Parceira"}</strong></span>
+          <a href="${p.link || "#"}" ${targetAttr} class="btn-offer">${textoBotao}</a>
+        </div>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+function abrirAdmin() {
+  const senha = prompt("Digite a senha administrativa:");
+  if (senha === SENHA_ADMIN) document.getElementById("adminModal").showModal();
+  else if (senha !== null) alert("Senha incorreta.");
+}
+
+function fecharAdmin() { document.getElementById("adminModal").close(); }
+
+async function salvarProduto(e) {
+  e.preventDefault();
+  const btn = document.getElementById("btnSalvar");
+  btn.textContent = "Salvando...";
+  btn.disabled = true;
+
+  const novoProduto = {
+    nome: document.getElementById("prodNome").value,
+    categoria: document.getElementById("prodCategoria").value,
+    descricao: document.getElementById("prodDesc").value,
+    loja: document.getElementById("prodLoja").value,
+    preco: document.getElementById("prodPreco").value || "Consultar na loja",
+    link: document.getElementById("prodLink").value,
+    imagem: document.getElementById("prodImagem").value
+  };
+
+  try {
+    const res = await fetch("/api/produtos", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(novoProduto)
+    });
+    if (!res.ok) throw new Error("Erro ao salvar");
+    document.getElementById("productForm").reset();
+    fecharAdmin();
+    await carregarProdutos();
+    alert("Produto publicado na Vitrine Clara!");
+  } catch (err) {
+    alert("Erro ao salvar no banco de dados. Verifique a tabela D1.");
+  } finally {
+    btn.textContent = "Publicar na Vitrine";
+    btn.disabled = false;
+  }
+}
+
+carregarProdutos();
+</script>
+</body>
+</html>
